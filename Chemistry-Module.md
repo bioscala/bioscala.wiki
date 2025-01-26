@@ -104,13 +104,6 @@ println(sequenceWithGap)  // Output: List(A, T, -, C, G)
 
 ---
 
-## **Next Steps**  
-
-- Explore the **[Attribute Module](Attribute-Module)** to learn how to work with biological sequences.  
-- Check out the **[Nucleotide Module](Nucleotide-Module)** for tools to align sequences.  
-- Join the community and help us improve BioScala!  
-
----
 
 **BioScala Team**  
 [GitHub](https://github.com/bioscala)
