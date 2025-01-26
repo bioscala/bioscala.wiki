@@ -104,13 +104,6 @@ println(dnaSequence.description)  // Output: Example DNA sequence
 
 ---
 
-## **Next Steps**  
-
-- Explore the **[Nucleotide Module](Nucleotide-Module)** to learn how to align sequences.  
-- Check out the **[Alignment Module](Alignment-Module)** for tools to manage metadata.  
-- Join the community and help us improve BioScala!  
-
----
 
 **BioScala Team**  
 [GitHub](https://github.com/bioscala)
