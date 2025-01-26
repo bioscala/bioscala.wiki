@@ -1,5 +1,3 @@
-# **Alignment Module**  
-
 The **Alignment Module** in BioScala provides tools for working with **sequence alignments**, including pairwise alignments, sparse alignments, and filtering. Whether you're aligning DNA, RNA, or protein sequences, this module offers **immutable, type-safe abstractions** to simplify your workflows.  
 
 ---
