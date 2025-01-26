@@ -89,13 +89,5 @@ println(customValue)  // Output: Some(custom_value)
 
 ---
 
-## **Next Steps**  
-
-- Explore the **[Sequence Module](Sequence-Module)** to learn how to work with biological sequences.  
-- Check out the **[Alignment Module](Alignment-Module)** for tools to align sequences.  
-- Join the community and help us improve BioScala!  
-
----
-
 **BioScala Team**  
 [GitHub](https://github.com/bioscala)
