@@ -114,13 +114,6 @@ println(transposed)
 
 ---
 
-## **Next Steps**  
-
-- Explore the **[Attribute Module](Attribute-Module)** to learn how to manage metadata for alignments.  
-- Check out the **[Sequence Module](Sequence-Module)** for high-level sequence abstractions.  
-- Join the community and help us improve BioScala!  
-
----
 
 **BioScala Team**  
 [GitHub](https://github.com/bioscala)
